@@ -26,33 +26,52 @@ An interactive 3D visualization of population density across Karnataka state, In
 
 ## Technology Stack
 
+- **TypeScript**: Type-safe JavaScript development
 - **MapLibre GL JS**: Open-source mapping library
 - **OpenStreetMap**: Base map tiles
-- **HTML5/CSS3/JavaScript**: Frontend implementation
+- **HTML5/CSS3**: Frontend implementation
 - **GeoJSON**: Data format for geographic features
+- **Real Census Data**: Census of India 2011 data
 
 ## Getting Started
 
 ### Prerequisites
 
+- Node.js 16+ and npm
 - A modern web browser with WebGL support
-- Python 3.x (for local development server)
 
 ### Installation
 
 1. Clone or download this repository
 2. Navigate to the project directory
-3. Start a local development server:
+3. Install dependencies and build the project:
 
 ```bash
-# Using Python 3
-python3 -m http.server 8000
-
-# Or using Python 2
-python -m SimpleHTTPServer 8000
+npm install
+npm run build
 ```
 
-4. Open your browser and navigate to `http://localhost:8000`
+4. Start a local development server:
+
+```bash
+# Option 1: Using npm script (recommended)
+npm run serve
+
+# Option 2: Build and serve in one command
+npm start
+```
+
+5. Open your browser and navigate to `http://localhost:8000`
+
+### Development
+
+For development with TypeScript watch mode:
+
+```bash
+npm run dev
+```
+
+This will watch for changes and automatically recompile TypeScript files.
 
 ### Usage
 
