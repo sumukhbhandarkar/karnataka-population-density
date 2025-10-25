@@ -1,0 +1,24 @@
+{
+  "name": "karnataka-population-density",
+  "version": "1.0.0",
+  "description": "Interactive 3D population density map of Karnataka state, India",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "karnataka",
+    "population",
+    "density",
+    "map",
+    "visualization",
+    "3d",
+    "maplibre",
+    "india"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
